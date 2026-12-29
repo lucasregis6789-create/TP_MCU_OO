@@ -1,0 +1,25 @@
+# ---------- Java ----------
+*.class
+bin/
+out/
+.vscode/
+
+# ---------- STM32CubeIDE : sorties de compilation ----------
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.o
+*.d
+*.su
+*.cyclo
+.metadata/
+.settings/
+
+# ---------- divers ----------
+*.log
+Thumbs.db
+.DS_Store
